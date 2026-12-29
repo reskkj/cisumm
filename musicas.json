@@ -194,6 +194,21 @@
     "genre": "Traps",
     "url": "https://github.com/reskkj/cisumm/releases/download/audio-v1/BRANDAO85_DESIREE_-_1_BILHAO-.hUm_x6SJmvA.mp3"
   },
+   {
+    "title": "Pensamentos intrusivos - EBONY",
+    "genre": "Traps",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v1/EBONY.-.Pensamentos.Intrusivos.Prod.AG.Beatz.Audio.Oficial.MP3_128K.mp3"  
+  },
+  {
+    "title": "SÓ ROCK 3",
+    "genre": "Traps",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v1/SO.ROCK.3.-.Major.RD_.Young.Ganni_.MC.Cabelinho_.Borges.prod.meLLo.MP3_128K.mp3"  
+  },
+  {
+    "title": "OK, Tá bom",
+    "genre": "Traps",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v1/SPNV.-.OK_.TABOM_.Niink_.NandaTsunami_.Veigh_.G.A._.Ghard.Clipe.Oficial.MP3_160K.mp3"  
+  },
   {
     "title": "365 DIAS - MC S Marks Ryan SP Jvila Aaron Modesto Magal Bruno MS e Luuky DJ Dael e DJ Japa NK",
     "genre": "Funk",
@@ -438,5 +453,40 @@
     "title": "Tipo Tobi (VERSÃO METAL)",
     "genre": "Geek",
     "url": "https://github.com/reskkj/cisumm/releases/download/audio-v3/Tipo_Tobi_VERSAO_METAL-.y9fwT8P7udA.mp3"
-  }
+  },
+  {  
+    "title": "Erro Favorito.",
+    "genre": "MPB",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v4/Erro.Favorito.MP3_128K.mp3"
+  },
+  {
+    "title": "DJONGA - Tipo",
+    "genre": "MPB",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v4/5.Djonga.-.Tipo.pt.MC.Kaio.MP3_128K.mp3"
+  },
+  {
+    "title": "Deusa - 2z/BK",
+    "genre": "MPB",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v4/BK_.part.Anchietx.e.2ZDinizz.prod.Nansy.Silvvz.-.Deusa.Visualizer.MP3_128K.mp3"
+  },
+  {
+    "title": "Coisas Naturais - Marina sena",
+    "genre": "MPB",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v4/Marina.Sena.-.Coisas.Naturais.Visualizer.MP3_128K.mp3"
+  },
+  {
+    "title": "Te encnotrar na Lapa - 2zdiniz",
+    "genre": "MPB",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v4/2ZDinizz.-.Te.Encontrar.Na.Lapa.feat.Camila.Zasoul.Lyric.Video._.PATRONO.MP3_128K.mp3"
+  },
+  {
+    "title": "Teia - Flora Matos",
+    "genre": "MPB",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v4/Flora.Matos.-.TEIA.-.FLORA.DE.CONTROLE.VISUALIZER.MP3_128K.mp3"
+  },
+  {
+    "title": "Faixa Amarela - 2zdiniz",
+    "genre": "MPB",
+    "url": "https://github.com/reskkj/cisumm/releases/download/audio-v1/2ZDinizz.-.Faixa.Amarela.feat.F.B.O.Lyric.Video._.PATRONO.MP3_128K.mp3"
+  },
 ]
